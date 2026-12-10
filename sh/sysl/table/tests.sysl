@@ -22,12 +22,12 @@ import sysl.text.from_utf8
 // filled in here -- otherwise every failure in this file would report this line.
 private same(got: string, want: string, what: string, file: string = __FILE__, line: long = __LINE__)
     if got != want
-        print("\n")
-        print(what)
-        print("\nwanted:\n")
-        print(want)
-        print("got:\n")
-        print(got)
+        println("\n")
+        println(what)
+        println("\nwanted:\n")
+        println(want)
+        println("got:\n")
+        println(got)
 
     assert(got == want, what, file, line)
 end same

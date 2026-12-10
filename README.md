@@ -24,12 +24,12 @@ Name it in your project's `sysl.hocon` and `sysl build` fetches it:
 
 ```hocon
 dependencies {
-  table { git = "github.com/sysl-lang/table", version = "0.1.6" }
+  table { git = "github.com/sysl-lang/table", version = "0.1.7" }
 }
 ```
 
 The coordinate is an identity rather than a URL, so it carries no `https://`, and `version` is the
-tag `v0.1.6` here.
+tag `v0.1.7` here.
 
 Or build it into an artifact and compile against that, which needs no fetching:
 
@@ -51,7 +51,7 @@ main()
     t.add(["C", 1972, true])
     t.add(["Python", 1991, false])
 
-    print(t.text())
+    println(t.text())
 ```
 
 ```
